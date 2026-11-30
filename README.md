@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D2021,35:3C3836,70:FE8019,100:FABD2F&height=210&section=header&text=MARIO&fontSize=48&fontColor=FBF1C7&fontAlignY=38&desc=SYSTEMS%20ENGINEERING%20%E2%80%A2%20OPEN%20SOURCE%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT&descAlignY=62&descSize=13" width="100%" alt="Mario a - Systems Engineering, Open Source and Software Development" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D2021,35:3C3836,70:FE8019,100:FABD2F&height=210&section=header&text=MARIO&fontSize=48&fontColor=FBF1C7&fontAlignY=38&desc=SYSTEMS%20ENGINEERING%20%E2%80%A2%20OPEN%20SOURCE%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT&descAlignY=62&descSize=13" width="100%" alt="Mario R - Systems Engineering, Open Source and Software Development" />
 
 <a href="https://marioramos.me"><img src="https://img.shields.io/badge/Portfolio-marioramos.me-FABD2F?style=for-the-badge&logo=firefox&logoColor=282828" alt="Portfolio" /></a>
 <a href="https://github.com/marrionesa"><img src="https://img.shields.io/badge/GitHub-@marrionesa-282828?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
