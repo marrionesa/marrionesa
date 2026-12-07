@@ -63,8 +63,6 @@ I enjoy solving problems close to the operating system: native APIs, hardware in
 
 ## <img src="https://cdn.simpleicons.org/github/FFFFFF" width="27" /> Open-source contributions
 
-I contribute to upstream projects through bug investigation, implementation, regression tests, documentation and maintenance. My merged work spans the Tauri ecosystem, Microsoft and GoogleCloudPlatform projects, alongside contributions across my own open-source repositories.
-
 ### Upstream contributions
 
 <div align="center">
