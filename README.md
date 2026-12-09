@@ -209,9 +209,7 @@ I build native plugins and reusable components for **Tauri v2**, exposing operat
   <sub>Engineering useful software, contributing upstream and learning by shipping.</sub>
 </div>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:282828,45:FE8019,100:FABD2F&height=100&section=footer" width="100%" alt="" />
-</div>
+
 
  
 </div>
