@@ -192,8 +192,6 @@ I build native plugins and reusable components for **Tauri v2**, exposing operat
 <img src="https://skillicons.dev/icons?i=linux,git,github,nginx,mysql,sqlite,cloudflare&theme=dark" alt="Linux, Git, GitHub, NGINX, MySQL, SQLite, Cloudflare and WordPress" />
 
 </div>
-
-
 ## <img src="https://cdn.simpleicons.org/handshake/FE8019" width="27" /> Find me online
 
 <div align="center">
