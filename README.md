@@ -1,214 +1,134 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D2021,35:3C3836,70:FE8019,100:FABD2F&height=210&section=header&text=MARIO&fontSize=48&fontColor=FBF1C7&fontAlignY=38&desc=SYSTEMS%20ENGINEERING%20%E2%80%A2%20OPEN%20SOURCE%20%E2%80%A2%20SOFTWARE%20DEVELOPMENT&descAlignY=62&descSize=13" width="100%" alt="Mario R - Systems Engineering, Open Source and Software Development" />
-<a href="https://marioramos.me"><img src="https://img.shields.io/badge/Portfolio-marioramos.me-FABD2F?style=for-the-badge&logo=firefox&logoColor=282828" alt="Portfolio" /></a>
-<a href="https://github.com/marrionesa"><img src="https://img.shields.io/badge/GitHub-@marrionesa-282828?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/marrionesa/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:hola@marioramos.es"><img src="https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
- 
-
-</div>
+`●` **mario ramos** · `marrionesa` | | | | |
+| :--- | :---: | :---: | :---: | ---: |
+| `marioramos.me` | [Stack](#stack) | [Proyectos](#proyectos) | [Plugins](#ecosistema-tauri-v2--plugins) | [**` GitHub ↗ `**](https://github.com/marrionesa) |
 
 ---
 
-## About me
-
-I'm **Mario Ramos**, a systems developer and open-source contributor from Spain.
-
-I design and build software across the stack, from native system integrations and desktop applications to developer tools, automation and infrastructure. My main engineering focus is **Rust, Tauri 2, TypeScript and Linux**.
-
-I enjoy solving problems close to the operating system: native APIs, hardware interfaces, process management, multimedia, cross-platform behaviour, testing and release engineering. I also contribute upstream to established open-source projects, including **Tauri, Tao and Microsoft tgrep**.
-
-- <img src="https://cdn.simpleicons.org/rust/CE412B" width="16" /> **Systems programming:** Rust, native integrations and platform APIs.
-- <img src="https://cdn.simpleicons.org/tauri/FFC131" width="16" /> **Desktop development:** Tauri 2, TypeScript and cross-platform applications.
-- <img src="https://cdn.simpleicons.org/linux/FCC624" width="16" /> **Linux engineering:** desktop environments, bootable systems, automation and infrastructure.
-- <img src="https://cdn.simpleicons.org/github/FFFFFF" width="16" /> **Open source:** upstream bug fixes, features, tests, documentation and release contributions.
-
-<div align="center">
-
-### Current focus
-
-<img src="https://img.shields.io/badge/Rust-Systems%20Programming-CE412B?style=flat-square&logo=rust&logoColor=white" />
-<img src="https://img.shields.io/badge/Tauri-Desktop%20%26%20Mobile-FFC131?style=flat-square&logo=tauri&logoColor=282828" />
-<img src="https://img.shields.io/badge/TypeScript-Application%20Architecture-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-Platform%20Engineering-FCC624?style=flat-square&logo=linux&logoColor=282828" />
-
-</div>
+> `● DISPONIBLE` &nbsp;·&nbsp; `MURCIA, ES` &nbsp;·&nbsp; `RUST` &nbsp;·&nbsp; `TAURI v2` &nbsp;·&nbsp; `LINUX`
+>
+> # Construyo software de sistemas, apps nativas y herramientas que duran.
+>
+> Desarrollador de sistemas y contribuidor open source enfocado en **Rust**, **Tauri 2**, **TypeScript** y **Linux**. Trabajo en la frontera entre el sistema operativo, las APIs nativas, la **ciberseguridad** y la experiencia de usuario moderna.
+>
+> [**` ✦ Ver Proyectos `**](#proyectos) &nbsp;&nbsp; [` ★ Aporte en restic 0.20.0 → `](#seguridad-y-open-source) &nbsp;&nbsp; `Zero bloat · Local-first`
 
 ---
 
-## GitHub Analytics
-
-<table>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://en-git.onrender.com/widget/marrionesa?type=trophy&theme=dark&accent=%23ffa348&success=%233fb950&purple=%23ffa348" alt="GitHub Trophies" />
-    </td>
-    <td colspan="2" align="center">
-      <img src="https://en-git.onrender.com/widget/marrionesa?type=full&theme=dark&accent=%23ffa348&success=%233fb950&purple=%23ffa348" alt="GitHub Overview" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <img src="https://en-git.onrender.com/widget/marrionesa?type=score&theme=dark&accent=%23ffa348&success=%233fb950&purple=%23ffa348" alt="GitHub Score" />
-    </td>
-    <td colspan="2" align="center">
-      <img src="https://en-git.onrender.com/widget/marrionesa?type=skills&theme=dark&accent=%2358a6ff&success=%233fb950&purple=%23a855f7" alt="GitHub Skills" />
-    </td>
-  </tr>
-</table>
-
-
-## <img src="https://cdn.simpleicons.org/github/FFFFFF" width="27" /> Open-source contributions
-
-### Upstream contributions
-
-<div align="center">
-
-| Project | Pull request | Contribution | Result |
-|:--|:--:|:--|:--:|
-| <img src="https://cdn.simpleicons.org/tauri/FFC131" width="16" /> **Tauri** | [#16057](https://github.com/tauri-apps/tauri/pull/16057) | Guard environment-variable modifications in tests with `serial_test` | <img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white" /> |
-| <img src="https://cdn.simpleicons.org/tauri/FFC131" width="16" /> **Tauri** | [#16280](https://github.com/tauri-apps/tauri/pull/16280) | Suggest the closest permission identifier when an unknown ACL permission is encountered | <img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white" /> |
-| <img src="https://cdn.simpleicons.org/tauri/FFC131" width="16" /> **Tao** | [#1351](https://github.com/tauri-apps/tao/pull/1351) | Handle failed Linux display initialisation as `Unavailable` in raw display handles | <img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white" /> |
-| <img src="https://github.com/microsoft.png" width="16" /> **Microsoft tgrep** | [#178](https://github.com/microsoft/tgrep/pull/178) | Implement `Error::source()` and add 13 tests for the error module | <img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white" /> |
-| <img src="https://cdn.simpleicons.org/google/4285F4" width="16" /> **Google GenMedia Creative Studio** | [#1912](https://github.com/GoogleCloudPlatform/genmedia-creative-studio/pull/1912) | Add a deprecation banner and audit deprecated `mcp-imagen-go` references | <img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white" /> |
-| <img src="https://cdn.simpleicons.org/google/4285F4" width="16" /> **Google GenMedia Creative Studio** | [#1915](https://github.com/GoogleCloudPlatform/genmedia-creative-studio/pull/1915) | Route users away from deprecated `mcp-imagen-go` | <img src="https://img.shields.io/badge/MERGED-8957E5?style=flat-square&logo=github&logoColor=white" /> |
-
-</div>
-
-### Tauri ecosystem - release contributions
-
-<div align="center">
-
-<a href="https://github.com/tauri-apps/tauri/releases"><img src="https://img.shields.io/badge/Tauri-Contributor%20in%20releases-FFC131?style=for-the-badge&logo=tauri&logoColor=282828" alt="Tauri release contributor" /></a>
-<a href="https://github.com/tauri-apps/tao/releases"><img src="https://img.shields.io/badge/Tao-Contributor%20in%20releases-24C8DB?style=for-the-badge&logo=tauri&logoColor=282828" alt="Tao release contributor" /></a>
-
-</div>
-
-My contributions are part of the upstream Tauri and Tao projects and their release history. This goes beyond maintaining personal repositories: I actively contribute fixes and improvements to software used by the wider ecosystem.
-
-
-<div align="center">
-
-<a href="https://github.com/pulls?q=is%3Apr+author%3Amarrionesa+is%3Amerged"><img src="https://img.shields.io/badge/View-all%20merged%20PRs-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="All merged pull requests" /></a>
-<a href="https://github.com/pulls?q=is%3Apr+author%3Amarrionesa"><img src="https://img.shields.io/badge/View-all%20pull%20requests-6E7781?style=for-the-badge&logo=github&logoColor=white" alt="All pull requests" /></a>
-
-</div>
+```text
+╭──────────────────────────────────────────────────────────────────────────────────────╮
+│ ● ● ●    ~/marioramos.me — zsh — 88×20                                       ⌘  v3.0 │
+├──────────────────────────────────────────────────────────────────────────────────────┤
+│  $ whoami --verbose                                                                  │
+│                                                                                      │
+│  ┌──────────────────────────────┐  ┌──────────────────────────────────────────────┐  │
+│  │ PERFIL                       │  │ STACK PRINCIPAL                              │  │
+│  │  Nombre  : Mario Ramos       │  │  Rust         ███████████████████░   95 %    │  │
+│  │  Handle  : @marrionesa       │  │  Tauri 2      ██████████████████░░   90 %    │  │
+│  │  Base    : Murcia, ES        │  │  Linux        █████████████████░░░   85 %    │  │
+│  │  Enfoque : Systems & Sec     │  │  TypeScript   ████████████████░░░░   80 %    │  │
+│  └──────────────────────────────┘  └──────────────────────────────────────────────┘  │
+│                                                                                      │
+│  $ status --upstream                                                                 │
+│  ● restic 0.20.0   SECURITY CREDIT   ● Tauri / Tao   merged   ● tgrep   merged       │
+╰──────────────────────────────────────────────────────────────────────────────────────╯
+```
 
 ---
 
+## Stack & Especialidades
 
+`01 / INGENIERÍA` &nbsp;·&nbsp; *Rendimiento nativo, seguridad por diseño e integración real con el SO.*
 
-
-
-
-## <img src="https://cdn.simpleicons.org/git/8EC07C" width="27" /> My software
-
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="180">
-        <a href="https://github.com/marrionesa/animabooter">
-          <img src="./assets/projects/animabooter.png" width="100" alt="AnimaBooter" /><br />
-          <b>AnimaBooter</b>
-        </a>
-        <br /><sub>Bootable media tooling · Rust + Tauri 2</sub>
-      </td>
-      <td align="center" width="180">
-        <a href="https://github.com/marrionesa/nodedesk">
-          <img src="./assets/projects/nodedesk.png" width="100" alt="NodeDesk" /><br />
-          <b>NodeDesk</b>
-        </a>
-        <br /><sub>Developer tooling · TypeScript monorepo</sub>
-      </td>
-      <td align="center" width="180">
-        <a href="https://github.com/marrionesa/animacam-os">
-          <img src="https://placehold.co/100x100/0A0A0A/F94144?text=AnimaCAM" width="100" alt="AnimaCAM-OS" /><br />
-          <b>AnimaCAM-OS</b>
-        </a>
-        <br /><sub>iPhone camera and video workflows</sub>
-      </td>
-      <td align="center" width="180">
-        <a href="https://github.com/marrionesa/animabackup">
-          <img src="./assets/projects/animabackup.svg" width="100" alt="AnimaBackup" /><br />
-          <b>AnimaBackup</b>
-        </a>
-        <br /><sub>Backup tooling · In development</sub>
-      </td>
-      <td align="center" width="180">
-        <a href="https://github.com/marrionesa/mp5-website">
-          <img src="./assets/projects/mp5.jpeg" width="100" alt="MP5" /><br />
-          <b>MP5</b>
-        </a>
-        <br /><sub>Adaptive video platform</sub>
-      </td>
-    </tr>
-  </table>
-</div>
+| `01` &nbsp; **Sistemas & Rust** | `02` &nbsp; **Desktop & Tauri 2** | `03` &nbsp; **Linux & Seguridad** |
+| :--- | :--- | :--- |
+| Programación de sistemas, APIs nativas, ONNX Runtime, gestión de procesos y utilidades CLI de bajo consumo. | Aplicaciones multiplataforma ligeras y plugins standalone publicados en `crates.io` y `npm`. | Herramientas de medios Linux arrancables, auditoría de rutas, local-first AI y hardening de software crítico. |
+| `Rust` `ONNX` `CLI` | `Tauri 2` `TypeScript` `crates.io` | `Linux` `Security` `Local-first` |
 
 ---
 
+## Proyectos destacados
 
+`02 / LABORATORIO` &nbsp;·&nbsp; *Software propio publicado en [github.com/marrionesa](https://github.com/marrionesa).*
 
+| Arquitectura / Preview | Ficha del proyecto |
+| :--- | :--- |
+| ``╭──────────────────────────╮``<br>``│          ╭───╮   ╭───╮   │``<br>``│   ╭╮  ╭──╯   ╰───╯   ╰─  │``<br>``│ ──╯╰──┤                  │``<br>``│   ╰╯  ╰──╮   ╭───╮   ╭─  │``<br>``│          ╰───╯   ╰───╯   │``<br>``│        U  V  R           │``<br>``│       s  t  e  m         │``<br>``╰──────────────────────────╯`` | **`AUDIO AI · ESCRITORIO`**<br><br>**uvrstem**<br><br>Aplicación de escritorio para separación de fuentes de audio (aislamiento de voces e instrumentales) con interfaz React/TypeScript, shell Tauri y pipeline nativo en Rust + ONNX Runtime.<br><br>`Rust` · `ONNX Runtime` · `Tauri`<br>[Ver repositorio →](https://github.com/marrionesa/uvrstem) &nbsp;·&nbsp; [SourceForge →](https://sourceforge.net/projects/uvrstem/) |
 
+| Ficha del proyecto | Arquitectura / Preview |
+| :--- | :--- |
+| **`LINUX · MEDIOS ARRANCABLES`**<br><br>**animabooter**<br><br>Herramienta para la selección de distribuciones Linux, descarga de ISOs oficiales y creación fiable de medios arrancables con flujo de trabajo optimizado y utilidades CLI.<br><br>`Linux` · `ISO Tooling` · `CLI`<br>[Ver en GitHub →](https://github.com/marrionesa) &nbsp;·&nbsp; [SourceForge →](https://sourceforge.net/projects/animabooter/) | ``╭──────────────────────────╮``<br>``│        ╭────────╮        │``<br>``│      ╭─╯        ╰─╮      │``<br>``│      │  ◉      ◉  │      │``<br>``│      │  ‾  ╰╯  ‾  │      │``<br>``│      ╰╮          ╭╯      │``<br>``│      ╰┴──────────╯       │``<br>``│       animabooter        │``<br>``╰──────────────────────────╯`` |
 
+---
 
+## Ecosistema Tauri v2 · Plugins
 
-## <img src="https://cdn.simpleicons.org/tauri/FFC131" width="27" /> Tauri plugins & ecosystem
+`03 / TAURI PLUGINS` &nbsp;·&nbsp; *Plugins standalone publicados en `crates.io` y `npm` para ampliar aplicaciones Tauri v2.*
 
-I build native plugins and reusable components for **Tauri v2**, exposing operating-system capabilities to cross-platform desktop and mobile applications.
+| Plugin | Registro | Descripción |
+| :--- | :---: | :--- |
+| **`beep`** | [crates.io](https://crates.io/crates/tauri-plugin-beep) · [npm](https://www.npmjs.com/package/tauri-plugin-beep-api) | Reproducción nativa de avisos y tonos del sistema |
+| **`hash`** | [crates.io](https://crates.io/crates/tauri-plugin-hash) · [npm](https://www.npmjs.com/package/tauri-plugin-hash-api) | Cálculo nativo de hashes y verificación de integridad de archivos |
+| **`hostname`** | [crates.io](https://crates.io/crates/tauri-plugin-hostname) · [npm](https://www.npmjs.com/package/tauri-plugin-hostname-api) | Consulta del nombre de host del sistema operativo |
+| **`mimetype`** | [crates.io](https://crates.io/crates/tauri-plugin-mimetype) · [npm](https://www.npmjs.com/package/tauri-plugin-mimetype-api) | Detección de tipos MIME de forma nativa y multiplataforma |
+| **`timezone`** | [crates.io](https://crates.io/crates/tauri-plugin-timezone) · [npm](https://www.npmjs.com/package/tauri-plugin-timezone-api) | Obtención de la zona horaria actual del sistema |
+| **`uuid`** | [crates.io](https://crates.io/crates/tauri-plugin-uuid) · [npm](https://www.npmjs.com/package/tauri-plugin-uuid-api) | Generación rápida de identificadores únicos (UUID) |
+| [**`power-monitor`**](https://github.com/marrionesa/tauri-plugin-power-monitor) | [crates.io](https://crates.io/crates/tauri-plugin-power-monitor) · [npm](https://www.npmjs.com/package/tauri-plugin-power-monitor-api) · [GitHub](https://github.com/marrionesa/tauri-plugin-power-monitor) | Supervisión del estado de energía y batería del dispositivo |
+| [**`brightness`**](https://github.com/marrionesa/tauri-plugin-brightness) | [GitHub](https://github.com/marrionesa/tauri-plugin-brightness) | Control nativo del brillo de pantalla desde Tauri v2 |
+| [**`ad2mob`**](https://github.com/marrionesa/tauri-plugin-ad2mob) | [GitHub](https://github.com/marrionesa/tauri-plugin-ad2mob) | Integración de anuncios móviles AdMob en apps Tauri v2 |
 
-<div align="center">
+> **`PUBLICADOS EN`** &nbsp;·&nbsp; [**`crates.io/users/marrionesa`**](https://crates.io/users/marrionesa) &nbsp;&nbsp; [`npmjs.com/~marrionesa`](https://www.npmjs.com/~marrionesa)
 
-| Plugin / project | Description | Stack |
-|:--|:--|:--:|
-| [tauri-plugin-power-monitor](https://github.com/marrionesa/tauri-plugin-power-monitor) | Battery state, power source and system sleep/wake events across Windows, macOS and Linux | <img src="https://cdn.simpleicons.org/rust/CE412B" width="20" /> |
-| [tauri-plugin-brightness](https://github.com/marrionesa/tauri-plugin-brightness) | Display brightness control through DDC/CI, `ddcutil` and Linux backlight interfaces | <img src="https://cdn.simpleicons.org/rust/CE412B" width="20" /> |
-| [tauri-plugin-ad2mob](https://github.com/marrionesa/tauri-plugin-ad2mob) | Google AdMob integration for Tauri v2 on Android and iOS | <img src="https://cdn.simpleicons.org/typescript/3178C6" width="20" /> |
-| [tauri-plugins](https://github.com/marrionesa/tauri-plugins) | Six standalone plugins: beep, hash, hostname, mimetype, timezone and UUID | <img src="https://cdn.simpleicons.org/rust/CE412B" width="20" /> |
-| [animacamos-core-public](https://github.com/marrionesa/animacamos-core-public) | Shared camera and video primitives for AnimaCAM applications | <img src="https://cdn.simpleicons.org/rust/CE412B" width="20" /> |
+---
 
-</div>
+## Seguridad y Open Source
 
- 
+`04 / UPSTREAM & SECURITY` &nbsp;·&nbsp; *Hallazgos de ciberseguridad, bugfixes y tests de regresión en proyectos críticos.*
 
-## <img src="https://cdn.simpleicons.org/stackblitz/1389FD" width="27" /> Tech stack
+> ### `★ DESTACADO DE CIBERSEGURIDAD` &nbsp;·&nbsp; **restic 0.20.0**
+>
+> Acreditado en las notas de lanzamiento de **restic 0.20.0** por reportar una **vulnerabilidad de seguridad en `restore`**: un repositorio manipulado con nombres de nodo en conflicto o desordenados (como un *symlink* y un directorio con el mismo nombre) podía engañar a `restic` para **escribir archivos fuera del directorio destino previsto**.
 
-<div align="center">
+```diff
+# HISTORIAL DE CONTRIBUCIONES UPSTREAM · @marrionesa
 
-### Languages
+@@ restic/restic · 0.20.0 (Ciberseguridad) @@
++ Reporte de vulnerabilidad: prevención de escritura fuera de la ruta destino
++ durante restore mediante nodos en conflicto / symlink + directorio homónimo
 
-<img src="https://skillicons.dev/icons?i=rust,ts,js,python,c,nodejs,php,bash&theme=dark" alt="Rust, TypeScript, JavaScript, Python, C, Node.js, PHP and Bash" />
+@@ Tauri Ecosystem (Tauri & Tao) @@
++ Guardado de modificaciones de variables de entorno en tests usando serial_test
++ Sugerencia del identificador de permiso más cercano ante permisos ACL desconocidos
++ Manejo seguro de inicialización fallida de display en Linux (Unavailable) en Tao #1351
 
-### Frameworks & application development
+@@ Microsoft · tgrep @@
++ Implementación de Error::source() junto con suite de tests para el módulo de errores
 
-<img src="https://skillicons.dev/icons?i=tauri,react,nextjs,qt,tailwind,vite&theme=dark" alt="Tauri, React, Next.js, Qt, Tailwind and Vite" />
+@@ Google Cloud Platform · GenMedia Creative Studio @@
++ Redirección de referencias obsoletas y banners de deprecación para mcp-imagen-go
+```
 
-### Systems, infrastructure & databases
+| Proyecto / Repositorio | Categoría | Resumen del aporte |
+| :--- | :---: | :--- |
+| **`restic/restic`** (`0.20.0`) | `Security` | Reporte de vulnerabilidad de *path escape* en `restore` |
+| **`tauri-apps/tauri`** | `DX & Tests` | Permisos ACL y aislamiento de tests con `serial_test` |
+| **`tauri-apps/tao`** | `Bugfix` | Manejo seguro de raw display handles en Linux (`#1351`) |
+| **`microsoft/tgrep`** | `Core & Tests` | Implementación de `Error::source()` y suite de tests |
+| **`GoogleCloudPlatform/genmedia`** | `Docs & DX` | Migración y avisos de deprecación en `mcp-imagen-go` |
 
-<img src="https://skillicons.dev/icons?i=linux,git,github,nginx,mysql,sqlite,cloudflare&theme=dark" alt="Linux, Git, GitHub, NGINX, MySQL, SQLite, Cloudflare and WordPress" />
+---
 
-</div>
+## Conectar
 
+`05 / CONTACTO`
 
-## <img src="https://cdn.simpleicons.org/handshake/FE8019" width="27" /> Find me online
+> ### ¿Colaboramos en algo interesante?
+>
+> Siempre abierto a conversar sobre **ingeniería de sistemas**, **ciberseguridad**, **Rust**, **open source** o herramientas nativas bien construidas.
+>
+> [**` ↗ github.com/marrionesa `**](https://github.com/marrionesa) &nbsp;&nbsp; [` ◈ marioramos.me `](https://marioramos.me) &nbsp;&nbsp; `Murcia, España · CET`
 
-<div align="center">
-  <a href="https://github.com/marrionesa"><img src="https://img.shields.io/badge/GitHub-marrionesa-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/marrionesa/"><img src="https://img.shields.io/badge/LinkedIn-marrionesa-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://marioramos.me"><img src="https://img.shields.io/badge/Website-marioramos.me-4E69C8?style=flat-square&logo=firefox&logoColor=white" alt="Website" /></a>
-  <a href="https://crates.io/users/marrionesa"><img src="https://img.shields.io/badge/crates.io-marrionesa-F94144?style=flat-square&logo=rust&logoColor=white" alt="crates.io" /></a>
-  <a href="https://www.npmjs.com/~marrionesa"><img src="https://img.shields.io/badge/npm-marrionesa-CB3837?style=flat-square&logo=npm&logoColor=white" alt="npm" /></a>
+---
 
-</div>
-
-<div align="center">
-  <sub>Engineering useful software, contributing upstream and learning by shipping.</sub>
-</div>
-
-
-
- 
-</div>
+| **● mario ramos** | **Navegación** | **Proyectos** | **Enlaces** |
+| :--- | :--- | :--- | :--- |
+| Sistemas, Rust, Seguridad & OSS.<br><br>`© 2026 marioramos.me` | [Stack](#stack)<br>[Proyectos](#proyectos)<br>[Plugins Tauri](#ecosistema-tauri-v2--plugins)<br>[Seguridad & OSS](#seguridad-y-open-source) | [uvrstem](#proyectos)<br>[animabooter](#proyectos)<br>[tauri-plugins](#ecosistema-tauri-v2--plugins) | [GitHub](https://github.com/marrionesa)<br>[Web oficial](https://marioramos.me)<br>[↑ Volver arriba](#) |
